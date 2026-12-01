@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Chess Zamz</string>
+    <string name="title_activity_main">Chess Zamz</string>
+    <string name="package_name">com.zamz.chess</string>
+    <string name="custom_url_scheme">com.zamz.chess</string>
+</resources>
